@@ -1,0 +1,3 @@
+# Local qualification evidence locations
+
+The operator workstation stores coordinator profiles at C:/dev/tools/mgpl-coordinator/file-only-policy/ and immutable qualification/review evidence under C:/dev/tools/mgpl-coordinator/operations/. These locations are evidence/profiles, not another authority or permission grant. Native CLI traces remain local rather than copying private account/runtime payloads into Git. The adoption PR supplies a sanitized hash manifest and final-head review/check links. A fresh machine needs its own approved tool setup and profile qualification; no portability or global installation is asserted.

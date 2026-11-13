@@ -1,0 +1,9 @@
+# Source and review provenance
+
+User instruction: resolve Playwright ownership, prepare the governance adoption PR with required independent review/checks, preserve evidence, and leave merge to Joel. Standing instructions: Codex coordinates, DeepSeek is Cline primary with all API costs approved; do not route OpenAI through Cline.
+
+Codex/OpenAI authored the source draft and this exact integration package. Cline/DeepSeek is assigned bounded mechanical placement of hash-bound prepared bytes, not content authorship. Codex runs checks and performs administrative PR preparation; fixed git packaging by Cline is recorded separately. Eligible Claude Code/Anthropic independently assesses policy/placement controls and formally audits/reviews the final placed head. Codex self-inspection and the five earlier advisory reviews do not satisfy that independent requirement. No proposed policy is used to authorize its own transition; current user instructions supply the task route and financial authority. Effective historical #139 records are inspected rather than invented.
+
+Review reports, actual invocations, receipts and pre/post-format hashes are preserved externally in C:/dev/tools/mgpl-coordinator/operations/20261110-governance-adoption-pr. The PR receives exact final-head assessment and operator-comment template. No user approval/merge is asserted.
+
+The legacy guard fixture dependency required three regression-test changes: Cline/DeepSeek delivered a partial implementation but two bounded attempts did not finish; evidence is retained. The coordinator handed final bounded test completion to Gemini/Antigravity in a separate snapshot workspace. No runtime guard or gate code is changed. Claude did not implement these tests and remains independent. The new one-operation placement profile is prepared but requires a transition-specific operator exception before activation; standing API cost approval is already recorded and is not requested again.

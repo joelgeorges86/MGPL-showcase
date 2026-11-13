@@ -1,0 +1,30 @@
+{
+  "revision": "cli-adoption-2026-11-10",
+  "status": "proposed_until_operator_adoption_and_merge",
+  "authority": "AGENTS.md sections 2, 3, 13, 14, 16",
+  "roles": {
+    "codex": {
+      "purpose": "Coordinator and eligible implementation/review",
+      "route": "OpenAI native"
+    },
+    "claude": {
+      "purpose": "Eligible implementation and independent assessment/review",
+      "route": "Anthropic native subscription"
+    },
+    "cline": {
+      "purpose": "Bounded implementation or mechanical placement",
+      "route": "DeepSeek API primary; standing all-cost authorization; no OpenAI through Cline"
+    },
+    "antigravity": {
+      "purpose": "Qualified bounded analysis/engineering",
+      "route": "Google native"
+    },
+    "copilot": {
+      "purpose": "GitHub troubleshooting and eligible task work",
+      "route": "GitHub Copilot native"
+    }
+  },
+  "history": "DOCS/governance/history/pre-cli-adoption-2026-11-10/DOCS/governance/v1.2/data/10-pace-roster.json",
+  "independence": "Different session/platform is not independent upstream; exclude implementation/placement participants. Governance audit is distinct from code review.",
+  "spending": "All DeepSeek API costs approved by Joel; no per-task cap or Cline-only narrowing; other separately billed work needs existing or new owner authorization."
+}

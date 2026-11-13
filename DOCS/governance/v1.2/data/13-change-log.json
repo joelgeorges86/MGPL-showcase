@@ -1,0 +1,165 @@
+{
+  "versions": [
+    {
+      "version": "1.0",
+      "date": "2026-09-29",
+      "summary": "Initial assessment. Nine Agents assessed across three phases."
+    },
+    {
+      "version": "1.1",
+      "date": "2026-09-30",
+      "summary": "28 factual corrections; 4 structural additions; 3 retest resolutions; Cline evidence-discipline finding; corrected Codex shell-execution claim; Auditor independence rule added; correlated-failure model added; slot configuration model added; Emergency definition reconciled."
+    },
+    {
+      "version": "1.2",
+      "date": "2026-10-01",
+      "summary": "Document Writer (Content) Primary and Prompt Author Primary reassigned to Claude Desktop; M365 removed from content-production roles; Gemini exclusion confirmed by second fidelity failure; three new findings (4.21, 4.22, 4.23); two citation corrections (Finding 4.20, Finding 37); test-design note added."
+    },
+    {
+      "version": "1.2",
+      "date": "2026-10-19",
+      "issue_ref": "#139",
+      "work_id": "AI-070",
+      "base": "e2e709da9171adae1dead5d65e20e25744fb5d7c",
+      "effect": "Effective at the operator’s merge into `develop` of the PR for governance issue #139 (work ID AI-070), using the adoption mechanism in AGENTS.md §16. The adoption comment, merge SHA and evaluation end date are recorded on that issue.",
+      "adoption": "The adoption mechanism is the operator’s adoption comment on governance issue #139, posted before merge and citing the SHA-256 of the final authoritative `edit-blocks.json`. The comment explicitly adopts option (b), every changed PACE assignment, and every named correlated-failure exception in 04 §3. The operator-approved merge of that issue’s PR into `develop` makes this amendment effective; the comment alone grants no authority.",
+      "summary": "Writing/audit assignments and bounded engineering PACE amended; Role 17 added; Role 13 retained. Option (b) and each named exception use AGENTS.md §16 adoption. Former Antigravity Frontend Emergency slot conditional on browser automation removed. §3.1 unchanged; §3.2 grants no paid execution.",
+      "history": "All original versions/findings and capability values retained. Original roster values, including Opus 5.5/xhigh/Max (5x), GPT-5.6 Sol/High/Plus, deepseek-v4-pro and confirmed via retest notes, are in 10-pace-roster.json historical_roster_2026_10_01. Original profile lines remain above their dated addenda.",
+      "evidence_record": "DOCS/governance/v1.2/integration/25-Agent-Operating-Model-Integration-2026-10-19.md",
+      "evaluation": "Merge timestamp through merge + 14 days; day 7/day 14 evidence includes blocked-work duration/cause; continue until amended absent operator decision.",
+      "review_standing": "Source reviews are historical/advisory; no approval, formal audit, gate pass or reviewer independence is asserted."
+    },
+    {
+      "version": "1.2",
+      "date": "2026-10-23",
+      "date_basis": "Authoring date within v1.2; not an adoption or effective date",
+      "issue_ref": "#139",
+      "status": "Proposed at authorship; current effectiveness follows this revision's actual #139 adoption-and-merge record under AGENTS.md §16. No activation is asserted here.",
+      "policy_ref": {
+        "document_number": 26,
+        "path": "DOCS/governance/v1.2/operations/26-Agent-Team-Operations-2026-10-23.md"
+      },
+      "summary": "Authors the document-26 bounded operations overlay within v1.2. Automatic switching remains prohibited before and after adoption. For plan-governed or coordinator-dispatched work, each handoff requires fresh explicit dispatch by the operator or designated coordinator and Principal Operator confirmation under a task route plan recorded on the work-unit issue. Otherwise, the operator explicitly selects and records the session-local route without requiring an issue or coordinator solely for routing. Integration commits count as implementation or placement and disqualify the integration owner from reviewing or auditing that work unit. Pilot success alone activates no inactive PACE slot. No PACE reassignment, general qualification expansion, independent backup level or spending authority is created.",
+      "budget": "The USD 20 monthly direct-DeepSeek ceiling is an operator-reported approved transcript decision, recorded in C:/dev/agent-bridges/cline/developer-qualification-20261023/DEEPSEEK-MONTHLY-BUDGET-OPERATOR-RECORD.md dated 2026-10-23. Historical direct-call spending authority and reconciled charges remain unknown; cap enforcement, expiry and accounting controls remain missing. This does not amend or replace AGENTS.md §3.1's separate Vertex limits or future $25 monthly reference. Accounting month, time zone and other activation fields remain unknown. Metered execution and paid fallback remain disabled pending a separate adopted activation amendment and its controls. No increased budget, spending authority or control completion is asserted.",
+      "scope": "The roster overlay applies prospectively to current roles, not historical snapshots. Existing eligibility, separation, capacity and inactive-lane restrictions remain in force unless separately amended through the applicable adoption mechanism.",
+      "effect": "Not effective merely because this entry or the authoring packet exists. The new prospective operator adoption on #139 must cite the final authoritative package SHA-256, all five named post-format committed-file SHA-256 values and the full placed HEAD SHA, followed by the qualifying human merge under AGENTS.md §16 and document 26. Any later commit, changed authoritative byte or mismatch invalidates approval and stales reviews. Actual adoption-and-merge records resolve current status; authorship-time pending labels do not override valid activation or clear pending qualifications and inactive slots. The earlier #139 amendment does not adopt this revision.",
+      "history": "All previous version entries, findings, the 2026-10-01 historical roster and the 2026-10-19 operating-model amendment are preserved unchanged. This entry records status at authorship; current effectiveness is resolved from the applicable adoption-and-merge record without rewriting historical approvals or restrictions. Historical source metadata and preservation claims have not been independently verified in this revision.",
+      "review_standing": "No new operator adoption, merge, formal audit, gate pass, qualification, reviewer-independence determination, control completion or paid-fallback activation is asserted."
+    },
+    {
+      "version": "cli-adoption-2026-11-10",
+      "date": "2026-11-10",
+      "status": "proposed_until_operator_adoption_and_merge",
+      "summary": "Reconcile CLI coordination, all-cost DeepSeek authorization, operator protections, exact approval/provenance and local/hosted gate ownership; no gate/workflow implementation change.",
+      "authority": "AGENTS.md section 16",
+      "historical_entries": "Retained evidence only; current authority is canonical AGENTS.md after activation."
+    }
+  ],
+  "findings": [
+    {
+      "id": "3.1",
+      "title": "Auditor independence breach",
+      "status": "Resolved"
+    },
+    {
+      "id": "3.2",
+      "title": "Missing Reviewer and Specifier roles",
+      "status": "Resolved — Reviewer and Specifier added"
+    },
+    {
+      "id": "3.3",
+      "title": "Correlated failure not modeled",
+      "status": "Resolved — model added"
+    },
+    {
+      "id": "3.4",
+      "title": "Emergency definition contradicts Idle Rule",
+      "status": "Resolved"
+    },
+    {
+      "id": "3.5",
+      "title": "Three-tier Reserved Actions internal contradictions",
+      "status": "Resolved"
+    },
+    {
+      "id": "3.6",
+      "title": "Tier tests do not produce tier assignments",
+      "status": "Resolved — lists authoritative, tests guidance"
+    },
+    {
+      "id": "3.7",
+      "title": "Enforcement behavioral not mechanical",
+      "status": "Partially resolved"
+    },
+    {
+      "id": "3.8",
+      "title": "Placements compare incomparable scores",
+      "status": "Resolved — slot configuration added"
+    },
+    {
+      "id": "3.9",
+      "title": "Slots name products not configurations",
+      "status": "Resolved"
+    },
+    {
+      "id": "3.10",
+      "title": "Authorship unrecorded",
+      "status": "Resolved — author field added"
+    },
+    {
+      "id": "4.1",
+      "title": "Claude Desktop — Document Writer (Placement) disagreement",
+      "status": "Resolved"
+    },
+    {
+      "id": "4.4",
+      "title": "Claude Code — Document Writer (Placement)",
+      "status": "Resolved — promoted to Alternate"
+    },
+    {
+      "id": "4.7",
+      "title": "Antigravity — Backend exclusion",
+      "status": "Resolved — Contingency"
+    },
+    {
+      "id": "4.8",
+      "title": "Antigravity — Database placement",
+      "status": "Resolved — removed"
+    },
+    {
+      "id": "4.13",
+      "title": "Cline — Frontend Primary under-evidenced",
+      "status": "Resolved — retained conditional"
+    },
+    {
+      "id": "4.16",
+      "title": "Codex — Not placed in any role",
+      "status": "Resolved — Discovery Alternate"
+    },
+    {
+      "id": "4.17",
+      "title": "Codex — shell execution works",
+      "status": "Resolved — claim corrected"
+    },
+    {
+      "id": "4.19",
+      "title": "M365 — Auditor Emergency conflict",
+      "status": "Resolved — removed"
+    },
+    {
+      "id": "4.21",
+      "title": "M365 synthesis failure",
+      "status": "Accepted — removed from content-production roles"
+    },
+    {
+      "id": "4.22",
+      "title": "Gemini reformat fidelity failure",
+      "status": "Accepted — remains excluded"
+    },
+    {
+      "id": "4.23",
+      "title": "ChatGPT file persistence gap",
+      "status": "Accepted — remains Alternate with caveat"
+    }
+  ]
+}

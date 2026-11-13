@@ -1,0 +1,25 @@
+{
+  "revision": "cli-adoption-2026-11-10",
+  "status": "proposed_until_operator_adoption_and_merge",
+  "canonical_action_table": "AGENTS.md section 3",
+  "operator_executes": [
+    "merge_develop",
+    "promote_main",
+    "production_mutation_or_deletion",
+    "infrastructure_provisioning",
+    "operational_IAM_DNS_firewall_trust_security",
+    "secret_creation_rotation_store_edits",
+    "billing_subscription_changes",
+    "interactive_account_grants"
+  ],
+  "never_workaround": [
+    "secret_disclosure",
+    "fabricated_evidence",
+    "self_review",
+    "control_TLS_gate_bypass",
+    "silent_provider_billing_substitution",
+    "unrestricted_delegation"
+  ],
+  "history": "DOCS/governance/history/pre-cli-adoption-2026-11-10/DOCS/governance/v1.2/data/12-reserved-actions.json",
+  "scope": "Reference register; canonical AGENTS.md defines exact actions and approval binding. No independent permission override."
+}

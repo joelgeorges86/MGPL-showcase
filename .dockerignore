@@ -1,0 +1,28 @@
+# Explicit allowlist: only the exact Dockerfile COPY/build inputs are included
+# in the build context. Everything else is excluded from the build context by
+# default (never deleted from disk): .env* secrets, local SQLite databases and
+# their WAL/SHM sidecars, backups, raw evidence, scratch files, and machine
+# settings.
+
+# Exclude everything first...
+*
+
+# ...then re-include exactly what the Dockerfile needs to COPY/build.
+!Dockerfile
+!.dockerignore
+!package.json
+!package-lock.json
+!tsconfig.json
+!src
+!src/**
+!public
+!public/**
+
+# Local settings and database files are not build inputs, even under src/public.
+**/.env*
+**/*.db
+**/*.db-*
+**/*.sqlite
+**/*.sqlite-*
+**/*.sqlite3
+**/*.sqlite3-*
